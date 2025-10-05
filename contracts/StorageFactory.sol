@@ -5,9 +5,22 @@ import {SimpleStorage} from "./SimpleStorage.sol";
 
 contract StorageFactory  {
 
-    SimpleStorage public simpleStorage;
-
+    SimpleStorage[] public listOfsimpleStorageContracts;
+    
     function createSimpleStorageContract() public {
-        simpleStorage = new SimpleStorage();
+        SimpleStorage newSimpleStorageContract = new SimpleStorage();
+        listOfsimpleStorageContracts.push(newSimpleStorageContract);
+    }
+
+    function sfStore(uint256 _simpleStorageIndex, uint256 _newSimpleStorageNumber) public {
+        //Address
+        // ABI - Application Binary Interface 
+        SimpleStorage mySimpleStorage = listOfsimpleStorageContracts[_simpleStorageIndex];
+        mySimpleStorage.store(_newSimpleStorageNumber);
+    }
+
+    function sfGet(uint256 _simpleStorageIndex) public view returns(uint256 ) {
+        SimpleStorage mySimpleStorage = listOfsimpleStorageContracts[_simpleStorageIndex];
+        return mySimpleStorage.retrieve();
     }
 }

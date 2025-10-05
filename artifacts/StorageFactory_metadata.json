@@ -13,8 +13,14 @@
 				"type": "function"
 			},
 			{
-				"inputs": [],
-				"name": "simpleStorage",
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "listOfsimpleStorageContracts",
 				"outputs": [
 					{
 						"internalType": "contract SimpleStorage",
@@ -23,6 +29,43 @@
 					}
 				],
 				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_simpleStorageIndex",
+						"type": "uint256"
+					}
+				],
+				"name": "sfGet",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_simpleStorageIndex",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_newSimpleStorageNumber",
+						"type": "uint256"
+					}
+				],
+				"name": "sfStore",
+				"outputs": [],
+				"stateMutability": "nonpayable",
 				"type": "function"
 			}
 		],
@@ -54,19 +97,19 @@
 	},
 	"sources": {
 		"contracts/SimpleStorage.sol": {
-			"keccak256": "0x0dcbee7f88e22c4c17f99e40be2bf29b976262f5d8e6f7667bea99322c6f76a4",
+			"keccak256": "0xfb85de7ee402fb564a4f0bb862c193b25a412c8246e4667857ea4eca0cc02238",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://e3b573fdd7d8b77edcd5f9e39077a4c8a0fa39c20157c384da05cf81d503f8b6",
-				"dweb:/ipfs/QmXAxHysqc3bXQTeqBaRJWmLfbCGH1YhHfPxLTwCL1gLBJ"
+				"bzz-raw://d1009657c9a087d99dafead80ace5599a66b57ee57805d10b8eaa8df60ad86f3",
+				"dweb:/ipfs/QmXqs2CdsK4x4yrcoA64NDRmc4emdbTk7ANJaxC2KNEkcv"
 			]
 		},
 		"contracts/StorageFactory.sol": {
-			"keccak256": "0xc42439266cf34e77920b003da9326221072a6b306bb5af7d1be4a6dbe5d4168c",
+			"keccak256": "0x1074872703dbd5fb1a120cdde57f6c5fc70669ee79c8c137ef38f6421c8f4a66",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://5ec91cfb50212b7a81afe466439b77039b743e7045e366760233aee7edd6162d",
-				"dweb:/ipfs/QmW66M9HnzXXSQruYdDVvi1KqRMLmghNXzdyW43cbNjQAk"
+				"bzz-raw://a88eb5ae3fa43b94b3a9b985d80b67bbd4c3f4367ea2f1eb85ff943fdb1a67eb",
+				"dweb:/ipfs/QmeaFGqaNYDEXWF2sDvt5dQqGLTzcgd4TTcARbDiFB2E11"
 			]
 		}
 	},
